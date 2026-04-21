@@ -32,3 +32,4 @@ The main files you'll edit:
 ## Tech Stack
 
 React 18 • Vite • React Router • Firebase Firestore
+# restaurant-starter-2
