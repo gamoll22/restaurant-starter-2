@@ -6,6 +6,12 @@ function About() {
         <p className="subtitle">
           Fresh seafood, coastal flavors, and a relaxing beachside atmosphere.
         </p>
+        <div className="about-image">
+  <img
+    src="/farzad-mohsenvand-M-HX9QpEq6U-unsplash.jpg"
+    alt="Coastal dining atmosphere"
+  />
+</div>
       </div>
 
       <div className="about-story">

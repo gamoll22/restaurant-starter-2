@@ -75,6 +75,12 @@ function Menu() {
         {/* TODO: Customize this heading for YOUR restaurant */}
         <h1>Our Menu</h1>
         <p>Fresh coastal flavors crafted with quality ingredients, featuring seafood favorites, hearty classics, and something for every craving</p>
+        <div className="menu-hero-image">
+  <img
+    src="/scott-greer-81yZExqt-J8-unsplash.jpg"
+    alt="Fresh coastal dishes"
+  />
+</div>
       </div>
 
       {categories.map((category) => (

@@ -31,7 +31,10 @@ function Home() {
         </div>
 
         <div className="welcome-image">
-          🌊 Fresh Seafood Daily
+         <img
+    src="/paul-einerhand-eysa6RORvl0-unsplash.jpg"
+    alt="Fresh seafood"
+  />
         </div>
       </section>
 
