@@ -65,7 +65,7 @@ function Contact() {
     }
 
     // TODO: You can customize this success message
-    setStatus("Thank you for reaching out! We'll get back to you soon.");
+    setStatus("Thanks for contacting Coastal Crave! We'll get back to you soon.");
     setFormData({ name: "", email: "", message: "" });
     setErrors({});
   }
@@ -76,8 +76,8 @@ function Contact() {
           TODO: Customize the heading and subtitle text below.
           ============================================================ */}
       <div className="contact-header">
-        <h1>Contact Us</h1>
-        <p>We'd love to hear from you!</p>
+        <h1>Contact Coastal Crave</h1>
+        <p>Have a question, feedback, or reservation inquiry? We'd love to hear from you!</p>
       </div>
 
       <div className="form-container">
@@ -94,7 +94,7 @@ function Contact() {
               name="name"
               value={formData.name}
               onChange={handleChange}
-              placeholder="Your full name"
+              placeholder="Enter your name"
             />
             {errors.name && <span className="error">{errors.name}</span>}
           </div>
@@ -108,7 +108,7 @@ function Contact() {
               name="email"
               value={formData.email}
               onChange={handleChange}
-              placeholder="your.email@example.com"
+              placeholder="Enter your email"
             />
             {errors.email && <span className="error">{errors.email}</span>}
           </div>
@@ -121,7 +121,7 @@ function Contact() {
               name="message"
               value={formData.message}
               onChange={handleChange}
-              placeholder="How can we help you?"
+              placeholder="Ask about reservations, catering, or anything else..."
               rows="5"
             ></textarea>
             {errors.message && <span className="error">{errors.message}</span>}
